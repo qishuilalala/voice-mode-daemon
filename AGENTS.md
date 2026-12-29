@@ -1,6 +1,6 @@
 # AGENTS.md — voice-mode-daemon（developer-only）
 
-> 面向在本仓库工作的 AI 编码代理。服务器级基线见 `~/.dsh/AGENTS.md`；本文件只放本仓库特有约束。
+> 面向在本仓库工作的 AI 编码代理。遵循当前客户端加载的全局规则。本文件补充本仓约束。
 > 单一真源：`CONTEXT.md`、`CODING_STANDARDS.md`、`GLOSSARY.md`、`SECURITY.md`。
 
 ## 命令
